@@ -14,3 +14,7 @@ flex-basis: 50%;
 main ::-webkit-scrollbar{
     display: none;
 }
+
+main .right{
+    background-color: #141414;
+}

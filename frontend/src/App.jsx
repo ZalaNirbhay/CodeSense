@@ -7,7 +7,7 @@ import axios from "axios";
 import Markdown from "react-markdown";
 
 const App = () => {
-  const [code, setCode] = useState('console.log("hello world")');
+  const [code, setCode] = useState('console.log("Just paste your code here and click the button to get feedback!");');
 
   const [responseData, setResponseData] = useState(null);
   const [error, setError] = useState("");
@@ -40,8 +40,8 @@ const App = () => {
   };
 
   return (
-    <main className="h-screen w-full flex gap-2 p-3 bg-gray-700 text-white">
-      <div className="relative left w-1/2 h-full bg-black rounded p-2">
+    <main className="h-screen w-full flex gap-2 p-3 bg-black text-white">
+      <div className="relative left w-1/2 h-full bg-black rounded p-2 border border-gray-700">
         <div className="code h-full">
           <Editor
             value={code}
@@ -62,7 +62,7 @@ const App = () => {
             }}
           />
         </div>
-        <div className=" absolute bottom-0 right-2 m-2  active:scale-95 p-2 text-black bg-white rounded">
+        <div className=" absolute bottom-0 right-2 m-2  active:scale-95 p-2 text-black  bg-white rounded">
           <button
             type="button"
             onClick={getResponse}
@@ -74,7 +74,7 @@ const App = () => {
         </div>
       </div>
 
-      <div className="right w-1/2 h-full p-2 bg-gray-900 rounded overflow-auto">
+      <div className="right w-1/2 h-full p-2 rounded overflow-auto border border-gray-700">
         {error && <p className="text-red-400 whitespace-pre-wrap">{error}</p>}
         {responseData && (
           <pre className="text-sm whitespace-pre-wrap">
