@@ -10,3 +10,7 @@ html,body,#root{
 main .left , .right{
 flex-basis: 50%;
 }
+
+main ::-webkit-scrollbar{
+    display: none;
+}
